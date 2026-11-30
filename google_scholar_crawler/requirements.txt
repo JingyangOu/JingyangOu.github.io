@@ -1,2 +1,4 @@
-jsonpickle==1.4.2
-scholarly==1.5.1
+scholarly==1.7.11
+# scholarly breaks with these newer releases:
+bibtexparser<2   # 2.x removed bibtexparser.bibdatabase (broke every run since 2026-09-08)
+httpx<0.28       # 0.28 removed the `proxies` argument used by ProxyGenerator
