@@ -82,9 +82,54 @@
             order: 2;
         }
 
+        // Narrow image column: <div class='paper-box-image paper-box-image-sm'>
+        .paper-box-image.paper-box-image-sm{
+            width: auto;
+            min-width: 0;
+            max-width: none;
+            flex: 0 0 220px;
+        }
+
+        .paper-box-image-sm + .paper-box-text{
+            flex: 1;
+            max-width: none;
+            padding-left: 1.5em;
+        }
+
     }
 
 
+}
+
+// Leave a blank line under the sidebar name (where the bio used to be)
+.sidebar .author__name {
+    @include breakpoint($large) {
+        margin-bottom: 36px;
+    }
+}
+
+.intern-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1em;
+
+    img {
+        width: 64px;
+        height: 64px;
+        flex: 0 0 64px;
+        margin-right: 1.2em;
+        border: 1px solid #e5e5e5;
+    }
+
+    p {
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    .intern-meta {
+        font-size: 0.85em;
+        color: #666;
+    }
 }
 
 $scroll_offset : 2em;

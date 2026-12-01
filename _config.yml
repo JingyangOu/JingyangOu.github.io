@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Jingyang Ou"
-description              : "Hi~ This is my academic homepage."
+# description              : "Hi~ This is my academic homepage."
 repository               : "JingyangOu/JingyangOu.github.io"
 google_scholar_stats_use_cdn : false
 
@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Jingyang Ou (欧竞阳)"
   avatar           : "images/avatar1.jpg"
-  bio              : "Renmin University of China"
+  bio              : # "Renmin University of China"
   location         : "Beijing, China"
   employer         : #"Hefei General Machinery Research Institute"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=6-wCRsoAAAAJ"
-  email            : "oujingyang@ruc.edu.cn"
+  email            : "jingyangou@ruc.edu.cn"
   researchgate     : #"https://www.researchgate.net/profile/Jian-Tang-53"
   uri              : 
   bitbucket        :
@@ -51,7 +51,8 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : 
+  twitter          : "Jingyang_Ou"
+  xiaohongshu      : "https://www.xiaohongshu.com/user/profile/64bbe7c1000000001403a8e5" 
   vine             :
   weibo            :
   xing             :
