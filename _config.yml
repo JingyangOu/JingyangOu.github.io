@@ -7,7 +7,9 @@
 
 # Site Settings
 title                    : "Jingyang Ou"
-# description              : "Hi~ This is my academic homepage."
+# Keep this as an empty string: if it is left unset, GitHub Pages falls back
+# to the repository description ("中文版学术主页").
+description              : ""
 repository               : "JingyangOu/JingyangOu.github.io"
 google_scholar_stats_use_cdn : false
 
