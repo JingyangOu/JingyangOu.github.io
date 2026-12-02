@@ -100,7 +100,7 @@ Large Language Diffusion Models.  \\
 <div class='intern-box'>
   <img src='images/alibaba.png' alt="Alibaba">
   <div>
-    <p><strong><a href="https://www.alibabagroup.com/">ATH Business Group, Alibaba</a></strong></p>
+    <p><strong><a href="https://www.alibabagroup.com/">Alibaba Token Hub, Alibaba Group</a></strong></p>
     <p>Research Intern</p>
     <p class='intern-meta'>2026.01 - Present</p>
     <p class='intern-meta'>Beijing, China</p>
