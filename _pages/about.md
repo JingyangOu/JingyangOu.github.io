@@ -43,7 +43,7 @@ My research focuses on developing principled, scalable, and efficient algorithms
 
 Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation.  \\
 ***Jingyang Ou***, *Ziheng Chen, Hongzhou Zhu, Liangyu Yuan, Yicheng Ji, Wenbo Su, Bo Zheng, Chongxuan Li* \\
-[[Paper]](https://arxiv.org/abs/2611.38678)
+[[Paper]](https://arxiv.org/abs/2611.38678) [[Code]](https://github.com/ML-GSAI/Causal-Self-Forcing) [[Demo]](https://jingyangou.github.io/Causal-Self-Forcing-Demo/)
 </div>
 </div>
 
